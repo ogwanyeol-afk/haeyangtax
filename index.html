@@ -344,6 +344,11 @@ footer{font-size:14px}
 .hero p.intro{margin-top:24px}
 }
 @media(max-width:360px){.calc-chips a::before{display:none}}
+
+footer .fi{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 0}
+footer .fi>*{white-space:nowrap}
+footer .fi span::before{content:"·";margin:0 8px;color:var(--on-dark-2)}
+@media(max-width:640px){footer .fi{display:grid;grid-template-columns:1fr;gap:4px}footer .fi span::before{content:none}footer .fi b{font-size:15px;margin-bottom:2px}}
 </style>
 </head>
 <body>
@@ -674,7 +679,7 @@ const F=[
 
 <footer>
   <div class="wrap">
-    <div><b>해양세무회계</b> · 세무사 오관열 · 전화 070-4772-0448 · 팩스 070-7966-0444</div>
+    <div class="fi"><b>해양세무회계</b><span>세무사 오관열</span><span>전화 070-4772-0448</span><span>팩스 070-7966-0444</span></div>
     <nav><a href="/yangdo.html">양도세 계산기</a><a href="/busan-jojeong.html">부산 조정대상지역</a><a href="/kijang.html">기장 자가진단</a><a href="/news.html">판례·뉴스</a></nav>
   </div>
 </footer>
