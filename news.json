@@ -1,95 +1,107 @@
 {
- "updated": "2027-01-01 11:41",
+ "updated": "2027-01-02 01:38",
  "items": [
   {
-   "title": "오늘부터 부가가치세가 10%로 인하되면 오토바이 가격이 오를까요?",
+   "title": "동작구, 소상공인 세무신고 비용 최대 20만원 지원",
+   "source": "시정일보",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zYzNoNGVmdlQzZjZlbjhzWE55YVhkVjlHaWJFRmoxdmtXRkJTTVpTeXZzWlFzVnJjU0lxa19BLVJ4MkQ1c0NISlFmaHdNcW01cEJVRFF1NVFsWTRZUEJtM2lvbzhoZjFGU2Uw?oc=5",
+   "date": "2027-01-01 23:54"
+  },
+  {
+   "title": "‘세무냥이’ 애인·가족 AI 계정 20여개 빌려 부정행위",
+   "source": "세계일보",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GSVJybVJRb0taNFNaMjRDNjZNOThYZDRSWWtTZjlidW5oVzVwMExsbjZYcmhhb3FxQURWeU03eXdoby1NOFNIYko2cGcyZC1WOVNJRU1ra1XSAVdBVV95cUxQZlk3ZmQ0cXpPRlVtemV6NWJhZEUtZEU5S2ZHOHlOUjVqVnJlOFZBcmRxMTFHQndWVmV1RlItb0llWU9kaWt0d3B1WXBrRzVYSkd0TUhaYWM?oc=5",
+   "date": "2027-01-01 23:50"
+  },
+  {
+   "title": "[이혼] 최태원·노소영 확정 판결로 보는 재산분할과 세금",
+   "source": "로톡",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1idTZUWmxjeUNXaG9UZTgwN180eWtkdWVFd3FjTDN5dFlxV2laMGUwejVTcWNGS0VHcjZVQXFYWU5uRzJpc21Za0RhSUVLZUk?oc=5",
+   "date": "2027-01-01 22:25"
+  },
+  {
+   "title": "‘AI 계정’ 수십 개, 여친·가족이…‘세무냥이’ 부정 알고도 도왔나",
+   "source": "JTBC",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vZElNMl95U1VWUlJXQlRqQklSQ0JWLU9wdkM1Si01QlFjSTR4cDNpcGxPSnlOSU9BYXNTeDhiVWpILU1JVHhmU1ppcV96cm95QnFLNQ?oc=5",
+   "date": "2027-01-01 21:31"
+  },
+  {
+   "title": "‘세무냥이’ 단독범행 아니었다…여자친구 가족 계정 20여개 빌려",
+   "source": "동아일보",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CbzBwU3lHM3I0MmlvajJKUjhBUW94MU5TcWlRYUxQYmNvUEFLZ3Z1ZHpqZ2lZb0pZU0gwaGRNR0tlQ1lOUk95ZUdLekdVS1NmbmtoNFZ6S2EwZVVTZDJRSkpzd3NndEJLdHVBZkRnS0xRMHJiTXfSAWZBVV95cUxNTHNwVUoyRHJwQlBJTW1tdHh4djVEak9tZDNzMWJMVFNRLTBEN0pDcGNlUFlUQU1MdUpYNDlSZE5RTjVxU0dLaE5DZURIWmtyV3JZaVc3UWJrNTZ5d2Jhek50dnNJOGc?oc=5",
+   "date": "2027-01-01 21:11"
+  },
+  {
+   "title": "여야, 일몰 4시간 앞두고 5개 법안 통과…지방세법·청년고용 연장",
+   "source": "이뉴스코리아",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51MmN5aGNCemFBQ0xMdG1XVXlIQ1JEcFJZN1luOVo5UjRxNGk1U0FVSVMzdHNzcTMydGo2eDlMdUt0MFNhMzlVTDhKd19LZTA?oc=5",
+   "date": "2027-01-01 21:09"
+  },
+  {
+   "title": "세무냥이 여친이 남친 범행 위해 '이것' 제공한 정황을 경찰이 포착했다",
+   "source": "위키트리",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VcFZvRTFfQU9HSVpMd1NmNWtndnBuQkdrcDVid0pEYjFCbTBoR05rank3TGFHTFM2eFNyaVNYUHhscWl4d203cEJJa21TZDJDYTZGenFn?oc=5",
+   "date": "2027-01-01 20:42"
+  },
+  {
+   "title": "부가가치세 2% 인하 이후 사람들은 지출 계획을 재검토하고 있으며, 기업들은 가격을 유지하기 위해 애쓰고 있습니다.",
    "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZOUR3MlFUME45MmxNVUtLZWlIRGJ0elRrenFtdXJucDIyaklCUVVhazV5N0RQUndiNmwtcHRjYVc1SGkxN08wbU9Bd013QldvMkptaV9jQ1Z2a0Q3NWprRjdMdDNMdkdxcFppSjJjRlRJdzRNbFlXUnMwd0dyazQ?oc=5",
-   "date": "2027-01-01 11:28"
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTJETHdpTXMyeGpXOUI2dDFhMnlpaE93NnhnYkFHcmwwUE9ySzJ0UHAyaUgyS1FMSllhNVBuRndGM1BQd1NqbnEtQ1B0YmJ1WTE4QWlMZERCOHVtUlduRXZiakRrRjluenhoT2htUXhVY1pYdGM1SWpGQU9oNHBNTGQ0enpZbnVtVlhwX3FTVDhwakdQdDB5cW5qU25HVGxFbmww?oc=5",
+   "date": "2027-01-01 20:21"
   },
   {
-   "title": "박용갑 의원 발의 지방세법 개정안 국회 통과…연 7조 원 지방재정 지원 연장",
-   "source": "https://www.sisaworld.kr/",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44Mkl0VlVvNnpDX1FWY19BX2tHX0ZpdU85Uy1yWDgybjJzNjlIcU4zYXp2TnRfTFNQRUhnYmhSNmFCMWxtWnNscERveE1kZTBsNUMwMzNHMkNNeXkya2xVY3B3b2gtNXBJY2c?oc=5",
-   "date": "2027-01-01 11:26"
+   "title": "여야 지방세법 처리 합의…소방·주거복지 재원 전환",
+   "source": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NUmNXVVV3b2dXMFZtOVpzZ0tuZml3MDU5Sjc0VjVIYzd5NWRBNXJRRDRDbHRyWUczd0xXVUVSQ3pJRnAyeU8xY0wyYw?oc=5",
+   "date": "2027-01-01 20:18"
   },
   {
-   "title": "국내생산세액공제 시행…삼전닉스·현대차 혜택, 시행령에 달렸다 By FinancialPost",
-   "source": "Investing.com 한국어",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16MG1VRkJxTVhmUHdqT0RQbmZ1UmxhamRqemZrUE8yekphQnc4cmlPelNNbExNVXZFRi01Tk01d29NdFRPMDUzTGFMMjVNVkxDZnhGYU03d0Z0dDE1N2QxRWVUOHUzSGlRWkc5LW5uRFY?oc=5",
-   "date": "2027-01-01 10:48"
+   "title": "세무냥이 수석 합격 비밀은 ‘AI 계정 20개’?…경찰, 여친까지 수사 확대",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55M2JGVXlWbjFaZUxMSVVZYUNYN2toc0VrSGlvbm50a2NKdVpSYWJPOHd2Ul9NbDZVajJEMnFkaGJTQ2JCaWpMU2ZhaWFjQ0VlV1hIYw?oc=5",
+   "date": "2027-01-01 19:37"
   },
   {
-   "title": "뉴섬, 연방 장학금 세액공제에 캘리포니아 참여 결정 — 기부하면 세금에서 1천7백 달러",
-   "source": "라디오코리아",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LMDRRTGc4cjVLZ2ZqeWU3YVNKNUJuM3p0eTUxOVdGNk1EMWtEbXZCclhjTEhoQlVTQWo5YjlPd3B1R240a1BpR2tPbzRJMDR1UFBwUkhpajNkYnFmUDNnV0ZsdnM?oc=5",
-   "date": "2027-01-01 10:48"
+   "title": "`세무냥이` 한 씨, 여자친구·가족에게 AI계정 20여개 빌려 부정행위",
+   "source": "부산일보",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zekdWLVBlNEk3Vm1UcnNVMUNQckEtYm1mTzgyX1ljb0Rua3h3S0NFWU4tcmJha3JUamlzVmFXdFVSZFcweG1zZUg1eFZ4cHVDWlRnX05qQXFVUjBNOFpZQXVSN1cxcjlRTWRCY0twMXZJdUNCVTVESjdNZTI?oc=5",
+   "date": "2027-01-01 19:20"
   },
   {
-   "title": "경기도, 소방 재원 확충 지방세법 개정 환영…\"국고 지원 법제화 시급\"",
-   "source": "아시아경제",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKSElURzduNGwyR1psdVVwYmkySmZXT0xzMGk1bTZKLVNiVkpsT3hCZlVKbER4ek1EZGRYQjFOMi1LQU8zRkJCSjFod2Y5VWNoRVpkUVhEdV9lS1NCRkllMQ?oc=5",
-   "date": "2027-01-01 10:36"
+   "title": "[인사] 국세청",
+   "source": "퍼블릭타임스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SdXgweDdCd2lJTXJmN3ZtczBNUVNEal9IQ2k0NTZqNjU1b0YzSl9zaXkwejRXdG5hOU5oR01DODlUZFhtTERqczQ1X3RxdFQ0dk1IYm9uMEM2cGJmTTRnYWlNZkpUY1lVTmfSAW5BVV95cUxNZEJQUlZfWkxvTUxzV2Y5a19tVkozMG1SbG5PWGxVRk1xM09wUzMyODI4Z1hVcHgwd004eXVBWFJmSjBWYkZpMFNVRVRNcXBLQ2haLUhiUEU5Vlc5WFktNHlhYTJTbTZ0WWFGS3Atdw?oc=5",
+   "date": "2027-01-01 18:54"
   },
   {
-   "title": "지방세법 등 일몰 법안 처리 합의…국힘 필리버스터 중단 : 정치",
-   "source": "기독일보",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyeGhCTWMzZmRZT2tjTTA3TUtlcko4cEl5YlVwUWZLSUFzQ3l0VzVIYVNncFNQcXVCOUVyYlhjSUdsakVnTXktTkdUbzJYMGNaVnJFaHJmWQ?oc=5",
-   "date": "2027-01-01 10:07"
+   "title": "`공범 없다`던 `AI 커닝` 세무냥이…여친·가족 계정 20여개 빌려 부정행위",
+   "source": "매일신문",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNQklDeV92dmdBVWpTeF8tMXh0VEZNTHBQMURRY0VMUzBSd2ctQjJ3QW5lTDZQaXRvZVdGX3dubXJxYl9RU3hKVU00MVdTQjlSNmtnRXc3X1RaZXdTUE9YTjB3?oc=5",
+   "date": "2027-01-01 18:40"
   },
   {
-   "title": "지방세기본법·지방세법 국회 통과…일몰법안 2건 가결 : 정치",
-   "source": "기독일보",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rNzlNSmYtZkNFSkstZnFsSFl4S2I1S1F2U0ZjR1R2VTQydVhMSDI2LTRicFV3ckZQY1BJLXpKSjRvVU9MNlliMGRIa0JBdG5yMENUUThOVQ?oc=5",
-   "date": "2027-01-01 10:02"
+   "title": "경기도, ‘지방세법’ 개정안 국회 통과 환영 후속 입법 촉구",
+   "source": "환경일보",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ha19ZdUlfeU5xOHZaS0J1d2oyYWpfU0g0TnN1X01Sd2dmTHBxQkNFYjhkLTZ6VFNxd1VFR2JaZDdCdGVEYkdLcFUtM0lLdEV5dnN1cC13bzU1VGh4Xy0xdkxFcWF5YlNo?oc=5",
+   "date": "2027-01-01 18:35"
   },
   {
-   "title": "양도세 중과 2주택자 5%P로 인하…종부세 기준 14억원",
-   "source": "자본시장뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DcWlqazVsMk93Y3JjQ2FlWTdPYjlQb0toZ0h0azNvMWxGT3FGbWpWSmtqRTg5a3JHekNJYnhvQVhEcHV1eU5ZMVJZTjhBU3c3Um1CLWNQQlZkR1VxS0U1NHpjVmxldEta?oc=5",
-   "date": "2027-01-01 09:30"
+   "title": "세무냥이, 여친·가족에게 AI 계정 20여개 빌렸다…경찰, 공범 의혹 수사",
+   "source": "경기일보",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44c0U4NXFHZzJOdzJ5MWVSYnZCTmUtSmNqRS1RbVNJOVpMYnlHMEFFYWg3bllCeVJaRWNOYnhmOF9RajNTNDdoZG5oWGxYVnB1MW85ei1ON0J5VlE?oc=5",
+   "date": "2027-01-01 18:32"
   },
   {
-   "title": "국세청의 ‘예치금 추가이자 과세’ 고집…“농협의 맞대응 절실”",
-   "source": "한국농정신문",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53bkh6bEltMVFzN3ZORlVVdHlWLVJRckhVaHZxNEs0Z2kzZnBjclcyWU9tbzJ1N3l1bkdSRmNyc3FnOXExODMzcGhXQmV3NHFYLTlvdXdKWkYtQ1hoQXdhSmlqMmtqd1HSAWtBVV95cUxOTE51LXJCVUxUYUtTSl94TzE2X25GU3BEblZuejNwWURhcFVRWWw5RFZKdHowdjdEcnV1dWFMTllWbEFqU1VyRkxnMm5kN1p6V2RfZnpuTWFiNUh0RzBMZnJBOUZXYl84aEx1TQ?oc=5",
-   "date": "2027-01-01 09:00"
+   "title": "국세청 vs 보람상조, 세금 전쟁 무승부? [과세전적부심]",
+   "source": "조세일보",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hejdRV0tMd25vYUNLZEgxa1JNbDgxVDl3Y1Q0aHk5QzlPMXlXSEVJMXB6YW1zQVRSQk5fQzNEN3diY3J4WFNTZWtaamRQRlRRWDRGcFVCT0JCMWppcWow?oc=5",
+   "date": "2027-01-01 14:17"
   },
   {
-   "title": "경기도, 지방세법 개정안 국회 통과 환영…추미애 지사 제안 이어 소방공무원 인건비 전면 국고 지원 촉구",
-   "source": "월드장애인사랑뉴스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05ZjVvcEd1bjMxd1NwVGNWc1dOUVVITXM4LXRONUFyU3E1UEdkQkJsMm11aURsY0s3djAycVZxU0FWdElGUW9MWjNtNmk3b0w3NGRyS0o5NUZwS0xWZy0ya2x0ZG16MWpodzZnUGlLUQ?oc=5",
-   "date": "2027-01-01 09:00"
-  },
-  {
-   "title": "경기도, 소방재원 확보 지방세법 개정에 \"의미 있는 진전\"",
-   "source": "OhmyNews",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85Rnp3V2gwbUlfdWJtZUJidDhyQ1lnSUhyZmJwV3V6YmNPa0lrNjcyb0VGMjZLUnQ1LUY4dUlLX0hBZWE1bENmbGRndTRFLUxZMU9Gc0xvSVVHbnBDU0ZaRGJ6dHRlSGFZREZ0YUNVN1hyS1BpNkdR0gF0QVVfeXFMUFJVclpubGVMTVRibVhjQ0I4SzlVWGNEMTJyWGNWU1R1WENWTGxlTXRWSjFCakR4aDQ0X0h5UGtRZFBBb1plT1hSV2V4dFNkVjBZeUhNTGdVWHhBVUc3WnBjTDdaZjJCZXNtU0lzWXV3bGh0TzI?oc=5",
-   "date": "2027-01-01 08:43"
-  },
-  {
-   "title": "NewZgraphic: 2027년 1월 1일부터 많은 상품과 서비스에 10%의 부가가치세율이 적용될 예정입니다.",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUFGcHdBOUx4VFE1WF9USUhJTDFMOUJHWWRrVGlBSnR6MUhrbUg1YnhnY2hEUkQtREh6bzRBcFNwd2hLQUJRZjJsbzh3SFF3dngyaXNSNnB0ZERWMGR3MUppSWdCT0VXSzZNN3JSWkZXSkpGRGtJT2kybXZMM3Y1RGc2X3B6a2lUZFkxeEdvbU1YeUxzWG5CYU81TkF1LTRhUi1B?oc=5",
-   "date": "2027-01-01 08:13"
-  },
-  {
-   "title": "국세청, 2027년 오피스텔·상업용 건물 기준시가 고시…전국 하락에도 서울 상승",
-   "source": "창업일보",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqYzNyZG5KSVQ4ZnAzdzFFa3RwZ1JxX3pLUHp6ZmJmNkRHckozTzdwYnN0WFZCd1pZQXlZbmI1OUkyOHdFaFg4Q2k0aGljb3hYTXpnWG95UEwxZmNJeHd3WlZQYnBVeWl4?oc=5",
-   "date": "2027-01-01 08:11"
-  },
-  {
-   "title": "신차·세액공제 ‘두 장의 카드’…국산차 내수 반격 통할까",
-   "source": "디지털데일리",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ea3FKM1NMODV5aVB6aHB5NnFreVZMY25KRzZxaExlSkt0eW9oUzFIeFVmYmhUUDN6Skw0M0pGQXJxWTI3dzdDbzFMUk92YU4yRmJnNjgtTlVUeFFVR1N1dmJR?oc=5",
-   "date": "2027-01-01 08:00"
-  },
-  {
-   "title": "AI 활용곡도 저작권료 지급… 뮤직비디오 제작비 세액공제도",
-   "source": "이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZXNHc1o3ZXppWHBUTTB3ZjVYMFl5d0dXNEw1Y0lJQTBaZDNkd2lXUXNDWWl3eThvQ1hfTy0zeXVCbUhIV0pVR21uZkg4Q3pocVZWbHNQSDNXOWlWWnFVbm9NZWV1a2UzcFpIalpHUlBwbXNMQlVrelQ0RjF1cGo5Yg?oc=5",
-   "date": "2027-01-01 08:00"
+   "title": "청년 첫 집 취득세 300만원 감면…고향사랑기부 세액공제 확대",
+   "source": "조세금융신문",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40V2xrZFFEZWZvOF82S01BX0FhY1FQdHJjakMxenpFWENnRDc2U3h6NHpUMllERGtzb1huanZxdmwwcU1PN2ZPck9LNDMyaGNtZzFUZ3Qtb2hSSl84TDRJdk9tRQ?oc=5",
+   "date": "2027-01-01 13:30"
   },
   {
    "title": "정미년 첫 세금 신고… 부가가치세 '25일'까지 [1월 세무일지]",
@@ -108,12 +120,6 @@
    "source": "조세일보",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RQTZwMGxCZVA5SmtJRzlSZEhTdzhKZ3N0aWxrekJlT1c0ZGxsbEI4MFdCcWU2Z3Q3aENRT1pyVDdDYVV1MFdKc3llLVhFQVhFR2wzTHVDRlBPQVFnMWRta2pXeUhLQUI4ZHRwbnJ0Yw?oc=5",
    "date": "2026-12-31 17:08"
-  },
-  {
-   "title": "부산지방세무사회, 2026 송년의 밤 개최",
-   "source": "세무사신문",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12N3lWb3FaR05wZEF5cTU1a0otdURrOUtvOUdRWlpqUDdTN2o4ZUhUSzhTdmN0UDVta3FhRWlnVXdvRVl0Ul9TeGdyWU1PUm9zTmZmMm9neUtRRzY0d3lFT2JqZ04xdkF3MXNNYw?oc=5",
-   "date": "2026-12-31 16:11"
   },
   {
    "title": "세무플랫폼 ‘공인’ 아닌 ‘통제’…국세청 행정지도 근거 마련",
@@ -212,6 +218,12 @@
    "date": "2026-12-31 08:04"
   },
   {
+   "title": "[정보보고]조세심판원장에 국세청 현직이 온다고?",
+   "source": "택스워치",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80bkRHaVRvRmt0T3hqYjhHYnpOb3p5TkV2VjFPelY2SHRVX0ZLSGppeElRWlJhN0UwM3ctNW1kY3hTMWEwMGdCbGlVZ1NCWkMwbVlKckhyWlZSWnhOeUhNeC1CUTA?oc=5",
+   "date": "2026-12-31 07:00"
+  },
+  {
    "title": "[속보] 방미통위, 윤 정부 'YTN 민영화 의결' 직권취소",
    "source": "조세일보",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43MFJITEptU3BxbEFpR1JOYV9xZzhTbllMX24xbXR4X0dMeHhuQi1PUmtZUmFUT0txdTRyNnc4U3ByOXhBZUh1djVCWE04eUsxT25pd241Zmo1dk52ZGh2OFBZeXN5RjhMTHRvZ0w3ZWdVc3hK?oc=5",
@@ -228,18 +240,6 @@
    "source": "조세일보",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyS0FUc2VyVUJFRTJMMEgwUEpyREZoZkNRcVlOdjUtbmhFTk13bl9KaElheVNGWWZ1YUsydGZaU0czMFh1OHVpNjZuVHpYTjZZYUNmRm9od21reUtuVTY4?oc=5",
    "date": "2026-12-29 17:30"
-  },
-  {
-   "title": "“13월의 월급, 아는 만큼 달라진다”… 한국세무사회, 「2026 연말정산 세무」 발간",
-   "source": "세무사신문",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04aXpPQ3RjUnZqRlhpLWQ2RGJkRlBwZGtIWUpIT2NLLUtPT1VncVlUREY1TzRZVUR0bkN4bnkzX1cyWWxjOUp2VjdzSTNkYjlpU1k2a0pXWGJkd0xqWDVZUXhXWEZqZTlObTltWQ?oc=5",
-   "date": "2026-12-29 16:56"
-  },
-  {
-   "title": "결혼때 1.5억 물려받아도 95%는 세금 0원…\"부의 대물림 수단 아닌가\"",
-   "source": "한국세정신문",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RS0tEWGhtOW1qZFR0X0NzckVPZE5jQXVYSEJPWkVIb2ViOUhMS042b2gtOTNudlVoamg4WkNFclRJaDJDS1lwQ0R6eVU5UUQyLWotRmxMQzZad1ZVQlFn?oc=5",
-   "date": "2026-12-29 15:21"
   }
  ]
 }
