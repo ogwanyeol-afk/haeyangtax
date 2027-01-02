@@ -64,7 +64,7 @@ input[type=date].in{min-height:34px}
 .opts{display:flex;flex-wrap:wrap;gap:4px 18px}
 .opts label,.chk{cursor:pointer;display:inline-flex;align-items:baseline;gap:6px;user-select:none;-webkit-tap-highlight-color:transparent}
 .opts input[type=radio],.opts input[type=checkbox],.chk input{position:absolute;opacity:0;width:1px;height:1px}
-.opts label span::before,.chk span.b::before{content:"□";display:inline-block;width:1.15em;font-size:16px;line-height:1}
+.opts label>input+span::before,.chk span.b::before{content:"□";display:inline-block;width:1.15em;font-size:16px;line-height:1}
 .opts input:checked+span::before,.chk input:checked+span.b::before{content:"■"}
 .opts input:focus-visible+span,.chk input:focus-visible+span.b{outline:1px dotted var(--ink)}
 .chk{display:flex;margin:4px 0}
@@ -124,20 +124,46 @@ input[type=date].in{min-height:34px}
 @media print{body{background:#fff;padding:0}.sheet{border:0}.mbar,.actions,.tabs{display:none}}
 [hidden]{display:none!important}
 #notes:empty{display:none}
+/* 줄바꿈 정리 */
+p,small,.hint,.notes p,td,th,.lead{text-wrap:pretty}
+.doc-title,.doc-sub,h2.sec{text-wrap:balance}
+.nw{white-space:nowrap}
+.doc-sub .seg{display:inline-block;white-space:nowrap}
+.docfoot span{white-space:nowrap}
+.docfoot .dot::before{content:" · "}
+.topline .formno,.topline .docno span{white-space:nowrap}
+/* 이미지 저장 */
+#save-toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#1c1c1c;color:#fff;padding:10px 16px;font-size:13.5px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:100;max-width:90vw;text-align:center}
+#save-toast.show{opacity:1}
+#save-ov{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#save-ov.show{display:flex}
+#save-ov .box{background:#fff;max-width:520px;width:100%;max-height:92vh;display:flex;flex-direction:column;border:1.5px solid #1c1c1c}
+#save-ov .msg{padding:12px 14px;font-size:14.5px;border-bottom:1px solid #1c1c1c;text-align:center}
+#save-ov img{width:100%;overflow:auto;flex:1;min-height:0;object-fit:contain;-webkit-touch-callout:default}
+#save-ov .row{display:flex;border-top:1px solid #1c1c1c}
+#save-ov .row a,#save-ov .row button{flex:1;text-align:center;padding:12px;font:inherit;font-size:15px;background:#fff;border:0;color:#1c1c1c;text-decoration:none;cursor:pointer}
+#save-ov .row a{background:#1c1c1c;color:#fff}
+@media (max-width:640px){
+  .topline{flex-direction:column;align-items:stretch;gap:2px;font-size:12px}
+  .topline .docno{text-align:right}
+  .doc-sub .seg{display:block}
+  .tabs .tsub{display:block;font-size:12px;font-weight:400;letter-spacing:0}
+  .doc-sub .sep{display:none}
+  .docfoot{padding:0 14px;font-size:12px}
+  .docfoot .dot.br::before{content:"";display:block}
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .actions .main{grid-column:1/-1;text-align:center}
+  .actions a,.actions button{text-align:center;padding:11px 6px}
+}
 </style>
 </head>
 <body>
 <main class="sheet">
-  <div class="topline">
-    <div class="formno">[별지 제1호 서식] <a href="/#tools">다른 계산서 보기</a></div>
-    <div class="docno">해양세무회계 제2027-양도-01호<br><span id="today"></span> 작성</div>
-  </div>
-
   <h1 class="doc-title">양도소득세 모의계산서</h1>
-  <p class="doc-sub">2027년 1월 1일 시행 「소득세법」 기준 · 홈택스 모의계산과 같은 순서</p>
+  <p class="doc-sub"><span class="seg">2027년 1월 1일 시행 「소득세법」 기준</span><span class="sep"> · </span><span class="seg">홈택스 모의계산과 같은 순서</span></p>
 
 
-  <p class="lead">아래 칸에 양도 내용을 적으면 세액이 바로 계산됩니다. 금액은 원 단위로 적습니다.</p>
+  <p class="lead">아래 칸에 양도 내용을 적으면 세액이 바로 계산됩니다.<br>금액은 원 단위로 적습니다.</p>
   <p class="kiki">- 아 래 -</p>
 
   <form id="form" autocomplete="off" novalidate>
@@ -206,11 +232,11 @@ input[type=date].in{min-height:34px}
     <div class="actions">
       <a class="main" href="https://map.naver.com/p/entry/place/1714950850?placePath=%2Fticket" target="_blank" rel="noopener">세무사 상담 예약</a>
       <a href="tel:070-4772-0448">전화 070-4772-0448</a>
-      <button type="button" onclick="window.print()">인쇄</button>
+      <button type="button" onclick="saveSheetImage(this)">이미지 저장</button>
     </div>
   </section>
 </main>
-<p class="docfoot">해양세무회계 · 대표 세무사 오관열 · 전화 070-4772-0448 · 팩스 070-7966-0444<br>부산광역시 부산진구 가야대로703번길 15, 5층 (부암역 8번출구)</p>
+<p class="docfoot"><span>해양세무회계 · 대표 세무사 오관열</span><span class="dot br">전화 070-4772-0448</span><span class="dot">팩스 070-7966-0444</span><br><span>부산광역시 부산진구 가야대로703번길 15, 5층</span> <span>(부암역 8번출구)</span></p>
 <a class="mbar" href="#result"><span>예상 납부세액 보기</span><b id="m-total">0원</b></a>
 <script>
 (function(){
@@ -389,12 +415,49 @@ input[type=date].in{min-height:34px}
     if(r.tax>0){const tr=document.createElement('tr');tr.innerHTML='<td class="op">+</td><td>지방소득세<small>산출세액의 10%</small></td><td class="v"></td>';tr.lastChild.textContent=won(local);flow.appendChild(tr)}
     r.notes.forEach(n=>{const d=document.createElement('p');if(n[0]==='warn')d.className='warn';d.textContent=n[1];notes.appendChild(d)});
   }
-  const t=new Date();$('today').textContent=`${t.getFullYear()}. ${t.getMonth()+1}. ${t.getDate()}.`;
+  const t=new Date();if($('today'))$('today').textContent=`${t.getFullYear()}. ${t.getMonth()+1}. ${t.getDate()}.`;
   $('form').addEventListener('input',render);
   $('form').addEventListener('change',render);
   $('form').addEventListener('submit',e=>e.preventDefault());
   window.__calc=calc;
   render();
+})();
+/* 계산서 이미지 저장 */
+(function(){
+  function loadH2C(){
+    return window.html2canvas ? Promise.resolve() : new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+  }
+  function toast(msg){let t=document.getElementById('save-toast');if(!t){t=document.createElement('div');t.id='save-toast';document.body.appendChild(t)}t.textContent=msg;t.className='show';clearTimeout(t._h);t._h=setTimeout(()=>t.className='',2600)}
+  function overlay(url,name){
+    let o=document.getElementById('save-ov');
+    if(!o){o=document.createElement('div');o.id='save-ov';o.innerHTML='<div class="box"><p class="msg">이미지를 <b>길게 눌러</b> 저장하세요.</p><img alt="계산서 이미지"><div class="row"><a class="dl">다운로드</a><button type="button" class="close">닫기</button></div></div>';document.body.appendChild(o);o.querySelector('.close').onclick=()=>o.classList.remove('show');o.addEventListener('click',e=>{if(e.target===o)o.classList.remove('show')})}
+    o.querySelector('img').src=url;const a=o.querySelector('.dl');a.href=url;a.download=name;o.classList.add('show');
+  }
+  window.saveSheetImage=async function(btn){
+    const old=btn?btn.textContent:'';
+    if(btn){btn.disabled=true;btn.textContent='저장 중…'}
+    try{
+      await loadH2C();
+      const el=document.querySelector('.sheet');
+      const canvas=await html2canvas(el,{scale:2,backgroundColor:'#ffffff',useCORS:true,ignoreElements:e=>!!(e.classList&&(e.classList.contains('actions')||e.classList.contains('tabs')))});
+      const d=new Date(),ds=`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
+      const name=`해양세무회계_${(document.querySelector('.doc-title')||{}).textContent.replace(/\s+/g,'')}_${ds}.png`;
+      const url=canvas.toDataURL('image/png');
+      const inApp=/KAKAOTALK|NAVER\(|; wv\)|Instagram|FBAN|FBAV|Line\//i.test(navigator.userAgent);
+      if(inApp){overlay(url,name)}
+      else{const blob=await new Promise(r=>canvas.toBlob(r,'image/png'));const bu=URL.createObjectURL(blob);const a=document.createElement('a');a.href=bu;setTimeout(()=>URL.revokeObjectURL(bu),5000);a.download=name;document.body.appendChild(a);a.click();a.remove();toast('이미지를 저장했습니다. 갤러리(다운로드)에서 확인하세요.')}
+    }catch(e){toast('저장하지 못했습니다. 화면 캡처를 이용해 주세요.')}
+    finally{if(btn){btn.disabled=false;btn.textContent=old}}
+  };
+})();
+/* 괄호·숫자 묶음이 줄 끝에서 갈라지지 않게 */
+(function(){
+  const re=/(\([^()]{1,26}\)|\d[\d,.]*\s?(?:억|만|천)?\s?(?:원|%p|%|년|개월|일|세|명|㎡))/g;
+  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentNode;if(!p||/^(SCRIPT|STYLE|OPTION|TEXTAREA|BUTTON)$/.test(p.nodeName)||p.closest('#flow,#a-out,#h-out,.grand,.nw'))return 2;return re.test(n.nodeValue)?1:2}});
+  const list=[];let n;while((n=w.nextNode()))list.push(n);
+  list.forEach(t=>{re.lastIndex=0;const f=document.createDocumentFragment();let last=0,m;const v=t.nodeValue;
+    while((m=re.exec(v))){if(m.index>last)f.appendChild(document.createTextNode(v.slice(last,m.index)));const s=document.createElement('span');s.className='nw';s.textContent=m[0];f.appendChild(s);last=m.index+m[0].length}
+    if(last<v.length)f.appendChild(document.createTextNode(v.slice(last)));t.parentNode.replaceChild(f,t)});
 })();
 </script>
 </body>
